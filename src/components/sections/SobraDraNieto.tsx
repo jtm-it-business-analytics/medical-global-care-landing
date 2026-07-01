@@ -114,8 +114,8 @@ export function SobraDraNieto() {
             {/* Credentials below photo */}
             <div className="flex flex-col" style={{ gap: "10px" }}>
               <p
-                className="font-montserrat text-mgc-teal m-0 tracking-[.04em]"
-                style={{ fontSize: ".75rem" }}
+                className="font-montserrat m-0 tracking-[.04em]"
+                style={{ fontSize: ".75rem", color: "#CCA78F" }}
               >
                 CMP 39306 · RNE 27948
               </p>
@@ -158,8 +158,8 @@ export function SobraDraNieto() {
                 style={{ marginBottom: "26px" }}
               >
                 <span
-                  className="font-montserrat uppercase text-mgc-teal tracking-[.4em]"
-                  style={{ fontSize: ".7rem" }}
+                  className="font-montserrat uppercase tracking-[.4em]"
+                  style={{ fontSize: ".7rem", color: "#CCA78F" }}
                 >
                   Fundadora
                 </span>
@@ -176,7 +176,7 @@ export function SobraDraNieto() {
                 }}
               >
                 Una visión clara detrás de{" "}
-                <span className="italic text-mgc-pink">cada tratamiento</span>
+                <span className="italic" style={{ color: "#CCA78F" }}>cada tratamiento</span>
               </h2>
             </motion.div>
 

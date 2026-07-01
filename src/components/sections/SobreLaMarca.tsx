@@ -85,8 +85,8 @@ export function SobreLaMarca() {
           transition={{ duration: 1, ease }}
         >
           <span
-            className="font-montserrat uppercase text-mgc-teal tracking-[.4em]"
-            style={{ fontSize: ".7rem" }}
+            className="font-montserrat uppercase tracking-[.4em]"
+            style={{ fontSize: ".7rem", color: "#CCA78F" }}
           >
             Sobre la marca
           </span>
@@ -118,7 +118,7 @@ export function SobreLaMarca() {
               transition={{ duration: 1.1, ease, delay: 0.08 }}
             >
               Un centro creado para{" "}
-              <span className="italic text-mgc-pink">quienes exigen</span> lo
+              <span className="italic" style={{ color: "#CCA78F" }}>quienes exigen</span> lo
               mejor para su piel
             </motion.h2>
 

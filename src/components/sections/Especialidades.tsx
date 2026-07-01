@@ -201,8 +201,8 @@ export function Especialidades() {
             style={{ marginBottom: "28px" }}
           >
             <span
-              className="font-montserrat uppercase text-mgc-teal tracking-[.4em]"
-              style={{ fontSize: ".7rem" }}
+              className="font-montserrat uppercase tracking-[.4em]"
+              style={{ fontSize: ".7rem", color: "#CCA78F" }}
             >
               Cinco especialidades
             </span>
@@ -216,7 +216,7 @@ export function Especialidades() {
             style={{ maxWidth: "fit-content", fontSize: "clamp(2rem,4.6vw,3.8rem)" }}
           >
             Cuidado dermatológico en{" "}
-            <span className="italic text-mgc-pink">todas sus dimensiones</span>
+            <span className="italic" style={{ color: "#CCA78F" }}>todas sus dimensiones</span>
           </h2>
         </motion.div>
 

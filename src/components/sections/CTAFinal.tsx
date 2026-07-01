@@ -75,11 +75,12 @@ export function CTAFinal() {
         transition={{ duration: 1.1, ease }}
       >
         <p
-          className="font-montserrat uppercase text-mgc-teal tracking-[.4em]"
+          className="font-montserrat uppercase tracking-[.4em]"
           style={{
             margin: 0,
             marginBottom: "clamp(22px,4vh,38px)",
             fontSize: ".7rem",
+            color: "#CCA78F",
           }}
         >
           Tu piel merece lo mejor
@@ -90,14 +91,15 @@ export function CTAFinal() {
           style={{ fontSize: "clamp(2.6rem,7vw,6rem)", marginBottom: "clamp(36px,6vh,56px)" }}
         >
           <span className="block">Cuidamos tu salud,</span>
-          <span className="block italic text-mgc-pink">realzamos tu belleza</span>
+          <span className="block italic" style={{ color: "#CCA78F" }}>realzamos tu belleza</span>
         </h2>
 
         <p
-          className="font-montserrat font-bold uppercase text-mgc-teal tracking-[.28em] m-0"
+          className="font-montserrat font-bold uppercase tracking-[.28em] m-0"
           style={{
             fontSize: "clamp(1.1rem,2.2vw,1.8rem)",
             marginBottom: "clamp(28px,4.5vh,44px)",
+            color: "#CCA78F",
           }}
         >
           Atención con previa cita

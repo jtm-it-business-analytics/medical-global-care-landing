@@ -10,10 +10,10 @@ const pilares = [
     titulo: "Profesional",
     desc: "Lenguaje preciso, respaldado por criterio médico. Sin promesas exageradas, priorizamos resultados verificables y naturales. Cada tratamiento parte de un diagnóstico riguroso.",
     delay: 0.04,
-    bg: "#2E8B7A",
-    textColor: "#F5EFE6",
-    descColor: "rgba(204,167,143,.78)",
-    accentLine: "rgba(204,167,143,.3)",
+    bg: "#F5EFE6",
+    textColor: "#CCA78F",
+    descColor: "rgba(0,0,0,.60)",
+    accentLine: "rgba(204,167,143,.45)",
     border: undefined,
     extraPadding: false,
   },
@@ -21,10 +21,10 @@ const pilares = [
     titulo: "Cercana",
     desc: "Trato cálido y empático, sin perder formalidad. Nos dirigimos a las personas, no solo a los procedimientos. Cada paciente merece sentirse escuchado.",
     delay: 0.12,
-    bg: "#E3D7CF",
-    textColor: "#000000",
-    descColor: "rgba(0,0,0,.72)",
-    accentLine: "rgba(0,0,0,.2)",
+    bg: "#F5EFE6",
+    textColor: "#CCA78F",
+    descColor: "rgba(0,0,0,.60)",
+    accentLine: "rgba(204,167,143,.45)",
     border: undefined,
     extraPadding: true,
   },
@@ -32,11 +32,11 @@ const pilares = [
     titulo: "Exclusiva",
     desc: "Posicionamiento premium: atención personalizada, resultados de excelencia, experiencia diferenciada. Porque tu piel merece lo mejor.",
     delay: 0.20,
-    bg: "#FFFFFF",
-    textColor: "#000000",
-    descColor: "rgba(0,0,0,.66)",
-    accentLine: "rgba(46,139,122,.4)",
-    border: "1px solid rgba(46,139,122,.2)",
+    bg: "#F5EFE6",
+    textColor: "#CCA78F",
+    descColor: "rgba(0,0,0,.60)",
+    accentLine: "rgba(204,167,143,.45)",
+    border: undefined,
     extraPadding: false,
   },
 ];
@@ -105,7 +105,7 @@ export function PorQueElegirnos() {
           >
             <span
               className="font-montserrat uppercase tracking-[.4em]"
-              style={{ fontSize: ".7rem", color: "#2E8B7A" }}
+              style={{ fontSize: ".7rem", color: "#CCA78F" }}
             >
               Por qué elegirnos
             </span>
@@ -115,7 +115,7 @@ export function PorQueElegirnos() {
             style={{ fontSize: "clamp(2rem,4.8vw,3.9rem)", color: "#000000" }}
           >
             Tres principios detrás de{" "}
-            <span className="italic text-mgc-pink">cada decisión</span>
+            <span className="italic" style={{ color: "#CCA78F" }}>cada decisión</span>
           </h2>
         </motion.div>
 
