@@ -14,7 +14,6 @@ const pilares = [
     textColor: "#CCA78F",
     descColor: "rgba(0,0,0,.60)",
     accentLine: "rgba(204,167,143,.45)",
-    border: undefined,
     extraPadding: false,
   },
   {
@@ -25,7 +24,6 @@ const pilares = [
     textColor: "#CCA78F",
     descColor: "rgba(0,0,0,.60)",
     accentLine: "rgba(204,167,143,.45)",
-    border: undefined,
     extraPadding: true,
   },
   {
@@ -36,7 +34,6 @@ const pilares = [
     textColor: "#CCA78F",
     descColor: "rgba(0,0,0,.60)",
     accentLine: "rgba(204,167,143,.45)",
-    border: undefined,
     extraPadding: false,
   },
 ];
@@ -130,8 +127,9 @@ export function PorQueElegirnos() {
               className="flex flex-col"
               style={{
                 background: pilar.bg,
-                border: pilar.border,
+                border: "1px solid rgba(204, 167, 143, 0.35)",
                 borderRadius: "2px",
+                boxShadow: "0 2px 8px rgba(0,0,0,0.05)",
                 padding: pilar.extraPadding
                   ? "clamp(40px,5.5vw,60px) clamp(24px,3vw,40px)"
                   : "clamp(32px,4.5vw,48px) clamp(24px,3vw,40px)",
