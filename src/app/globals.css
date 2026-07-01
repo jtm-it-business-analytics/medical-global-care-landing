@@ -1,26 +1,64 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Brand colors */
+  --color-mgc-black:      #000000;
+  --color-mgc-gold:       #D4AF6A;
+  --color-mgc-gold-deep:  #9C7A3D;
+  --color-mgc-cream:      #CCA78F;
+  --color-mgc-teal:       #2E8B7A;
+  --color-mgc-pink:       #F2A5BA;
+  --color-mgc-sage:       #E3D7CF;
+
+  /* Font families — referencing Next.js font CSS variables (--nf-*) */
+  --font-playfair:   var(--nf-playfair), serif;
+  --font-montserrat: var(--nf-montserrat), sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  ::selection {
+    background-color: #CCA78F33;
+    color: #000000;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #CCA78F;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2E8B7A44;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2E8B7A88;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility gold-glow {
+  box-shadow: 0 0 30px rgba(212, 175, 106, 0.15), 0 0 60px rgba(212, 175, 106, 0.05);
+}
+
+@utility gold-text-glow {
+  text-shadow: 0 0 40px rgba(212, 175, 106, 0.3);
+}
+
+@utility teal-text-glow {
+  text-shadow: 0 0 40px rgba(46, 139, 122, 0.35), 0 0 80px rgba(46, 139, 122, 0.15);
+}
+
+@utility pink-text-glow {
+  text-shadow: 0 0 40px rgba(242, 165, 186, 0.6), 0 0 80px rgba(242, 165, 186, 0.25);
+}
+
+@utility border-gold-subtle {
+  border-color: rgba(212, 175, 106, 0.15);
 }
