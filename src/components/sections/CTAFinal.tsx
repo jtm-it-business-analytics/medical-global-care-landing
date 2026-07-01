@@ -10,7 +10,7 @@ export function CTAFinal() {
     <section
       className="relative overflow-hidden text-center"
       style={{
-        background: "#CCA78F",
+        background: "#F5EFE6",
         padding: "clamp(96px,16vh,180px) clamp(20px,5vw,72px)",
       }}
     >
@@ -107,7 +107,7 @@ export function CTAFinal() {
           href="https://wa.me/51995571195?text=Hola%2C%20quisiera%20reservar%20una%20cita%20en%20Medical%20Global%20Care"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-[14px] bg-mgc-pink text-mgc-black font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#DA95A7] hover:-translate-y-[2px]"
+          className="inline-flex items-center gap-[14px] bg-mgc-pink text-mgc-black font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#D4C8C0] hover:-translate-y-[2px]"
           style={{ fontSize: ".74rem", letterSpacing: ".22em", padding: "20px 40px" }}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">

@@ -5,9 +5,10 @@
   --color-mgc-black:      #000000;
   --color-mgc-gold:       #D4AF6A;
   --color-mgc-gold-deep:  #9C7A3D;
-  --color-mgc-cream:      #CCA78F;
+  --color-mgc-cream:      #F5EFE6;
+  --color-mgc-hero:       #CCA78F;
   --color-mgc-teal:       #2E8B7A;
-  --color-mgc-pink:       #F2A5BA;
+  --color-mgc-pink:       #E3D7CF;
   --color-mgc-sage:       #E3D7CF;
 
   /* Font families — referencing Next.js font CSS variables (--nf-*) */
@@ -21,8 +22,8 @@
   }
 
   ::selection {
-    background-color: #CCA78F33;
-    color: #000000;
+    background-color: #2E8B7A33;
+    color: #0D0D0D;
   }
 
   ::-webkit-scrollbar {
@@ -30,7 +31,7 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #CCA78F;
+    background: #F5EFE6;
   }
 
   ::-webkit-scrollbar-thumb {
@@ -56,7 +57,7 @@
 }
 
 @utility pink-text-glow {
-  text-shadow: 0 0 40px rgba(242, 165, 186, 0.6), 0 0 80px rgba(242, 165, 186, 0.25);
+  text-shadow: 0 0 40px rgba(227, 215, 207, 0.6), 0 0 80px rgba(227, 215, 207, 0.25);
 }
 
 @utility border-gold-subtle {

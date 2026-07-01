@@ -145,7 +145,7 @@ export function Especialidades() {
     <section
       className="relative overflow-hidden"
       style={{
-        background: "#CCA78F",
+        background: "#F5EFE6",
         padding: "clamp(80px,13vh,150px) clamp(20px,5vw,72px)",
       }}
     >
@@ -208,7 +208,7 @@ export function Especialidades() {
             </span>
             <span
               className="flex-1"
-              style={{ height: "1px", background: "rgba(242,165,186,.55)" }}
+              style={{ height: "1px", background: "rgba(227,215,207,.55)" }}
             />
           </div>
           <h2

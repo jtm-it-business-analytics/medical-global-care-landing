@@ -11,7 +11,7 @@ const pilares = [
     desc: "Lenguaje preciso, respaldado por criterio médico. Sin promesas exageradas, priorizamos resultados verificables y naturales. Cada tratamiento parte de un diagnóstico riguroso.",
     delay: 0.04,
     bg: "#2E8B7A",
-    textColor: "#CCA78F",
+    textColor: "#F5EFE6",
     descColor: "rgba(204,167,143,.78)",
     accentLine: "rgba(204,167,143,.3)",
     border: undefined,
@@ -21,7 +21,7 @@ const pilares = [
     titulo: "Cercana",
     desc: "Trato cálido y empático, sin perder formalidad. Nos dirigimos a las personas, no solo a los procedimientos. Cada paciente merece sentirse escuchado.",
     delay: 0.12,
-    bg: "#F2A5BA",
+    bg: "#E3D7CF",
     textColor: "#000000",
     descColor: "rgba(0,0,0,.72)",
     accentLine: "rgba(0,0,0,.2)",
@@ -46,7 +46,7 @@ export function PorQueElegirnos() {
     <section
       style={{
         position: "relative",
-        background: "#CCA78F",
+        background: "#F5EFE6",
         color: "#000000",
         padding: "clamp(80px,13vh,150px) clamp(20px,5vw,72px)",
         overflow: "hidden",

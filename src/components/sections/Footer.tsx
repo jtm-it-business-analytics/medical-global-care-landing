@@ -37,7 +37,7 @@ export function Footer() {
     <footer
       style={{
         background: "#000000",
-        borderTop: "1px solid rgba(242,165,186,.18)",
+        borderTop: "1px solid rgba(227,215,207,.18)",
       }}
     >
       <div
@@ -90,12 +90,12 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-[12px] no-underline transition-colors duration-200"
-              style={{ color: "#CCA78F" }}
+              style={{ color: "#F5EFE6" }}
               onMouseOver={(e) =>
                 ((e.currentTarget as HTMLElement).style.color = "#2E8B7A")
               }
               onMouseOut={(e) =>
-                ((e.currentTarget as HTMLElement).style.color = "#CCA78F")
+                ((e.currentTarget as HTMLElement).style.color = "#F5EFE6")
               }
             >
               <svg
@@ -130,7 +130,7 @@ export function Footer() {
                   className="inline-flex items-center gap-[12px] no-underline transition-colors duration-200"
                   style={{ color: "rgba(245,239,230,.6)" }}
                   onMouseOver={(e) =>
-                    ((e.currentTarget as HTMLElement).style.color = "#CCA78F")
+                    ((e.currentTarget as HTMLElement).style.color = "#F5EFE6")
                   }
                   onMouseOut={(e) =>
                     (
@@ -157,7 +157,7 @@ export function Footer() {
           style={{
             height: "1px",
             background:
-              "linear-gradient(90deg,transparent,rgba(242,165,186,.35),transparent)",
+              "linear-gradient(90deg,transparent,rgba(227,215,207,.35),transparent)",
             margin: "clamp(32px,5vh,48px) 0 clamp(20px,3vh,28px)",
           }}
         />
