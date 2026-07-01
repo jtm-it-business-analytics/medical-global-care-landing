@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Medical Global Care — Landing Page
 
-## Getting Started
+Centro de especialidades médicas y estética, Surco, Lima.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router) + TypeScript
+- Tailwind CSS v4 (paleta de marca MGC via @theme)
+- Framer Motion (animaciones cinematográficas)
+- Fuentes: Playfair Display, Montserrat, Allura
+
+## Desarrollo local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploy a Vercel
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Push este repo a GitHub
+2. Importar en vercel.com → New Project → seleccionar el repo
+3. Framework: Next.js (auto-detectado)
+4. Sin variables de entorno requeridas para producción
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Assets pendientes
 
-## Learn More
+- [ ] `public/Logo_Medical_Global_Care.png` — logo oficial (a color, dorado sobre negro)
+- [ ] Foto profesional de la Dra. Nieto (reemplazar placeholder en SobraDraNieto.tsx)
+- [ ] Bio real de la Dra. Nieto (marcado con TODO en el código)
+- [ ] OG image final: `npm run generate:og` (requiere el logo en public/)
 
-To learn more about Next.js, take a look at the following resources:
+## Generar OG image
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run generate:og
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Requiere `puppeteer` y el logo en `public/Logo_Medical_Global_Care.png`.
 
-## Deploy on Vercel
+## Estructura de secciones
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Hero — logo animado + slogan + CTA WhatsApp
+2. Sobre la marca — descripción oficial
+3. Especialidades — 5 servicios en grid
+4. Por qué elegirnos — 3 pilares de marca
+5. Sobre la Dra. Nieto — placeholder con TODO
+6. Contacto — mapa + datos reales
+7. CTA final — repetición del slogan
+8. Footer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Colores de marca
+
+| Token | Hex | Uso |
+|-------|-----|-----|
+| mgc-black | #0D0D0D | Fondo base |
+| mgc-gold | #D4AF6A | Color de marca |
+| mgc-gold-deep | #9C7A3D | Degradados |
+| mgc-cream | #F5EFE6 | Texto |
+| mgc-sage | #8FA395 | Acento bienestar |
+
+## Notas técnicas
+
+Este proyecto usa Tailwind CSS v4. Los tokens de diseño se configuran
+via `@theme` en `src/app/globals.css`. El archivo `tailwind.config.ts`
+existe como referencia de los tokens de diseño pero no es cargado por Tailwind v4.
+
+Las fuentes de Next.js (Playfair Display, Montserrat, Allura) usan las
+variables CSS `--nf-playfair`, `--nf-montserrat` y `--nf-allura`
+respectivamente, que son referenciadas desde el `@theme` de Tailwind.

@@ -92,7 +92,7 @@ export function SobreLaMarca() {
           </span>
           <span
             className="flex-1"
-            style={{ height: "1px", background: "rgba(227,215,207,.55)" }}
+            style={{ height: "1px", background: "rgba(204, 167, 143, .55)" }}
           />
         </motion.div>
 
