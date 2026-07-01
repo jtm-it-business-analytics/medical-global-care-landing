@@ -160,7 +160,7 @@ export function Hero() {
             href="https://wa.me/51995571195?text=Hola%2C%20quisiera%20reservar%20una%20cita%20en%20Medical%20Global%20Care"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-[14px] bg-mgc-pink text-white font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#D4C8C0] hover:-translate-y-[2px]"
+            className="inline-flex items-center gap-[14px] bg-[#000000] text-white font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#222222] hover:-translate-y-[2px]"
             style={{ fontSize: ".72rem", letterSpacing: ".22em", padding: "18px 32px" }}
           >
             <WaSvg />
