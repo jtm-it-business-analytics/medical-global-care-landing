@@ -143,7 +143,7 @@ export function SobreLaMarca() {
           </div>
 
           {/* Right column: crossfade carousel square */}
-          <div className="flex items-center justify-center" style={{ flexShrink: 0 }}>
+          <div className="w-full md:w-auto flex items-center justify-center" style={{ flexShrink: 0 }}>
             <motion.div
               className="relative overflow-hidden w-full aspect-square md:w-[380px] md:h-[380px] lg:w-[480px] lg:h-[480px]"
               initial={{ opacity: 0, y: 20 }}

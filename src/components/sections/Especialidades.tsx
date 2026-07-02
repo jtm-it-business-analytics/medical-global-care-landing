@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 
@@ -68,6 +69,11 @@ interface CardProps {
 }
 
 function EspecialidadCard({ esp, featured = false }: CardProps) {
+  const [isTouchDevice, setIsTouchDevice] = useState(false);
+  useEffect(() => {
+    setIsTouchDevice(!window.matchMedia("(hover: hover)").matches);
+  }, []);
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -79,7 +85,7 @@ function EspecialidadCard({ esp, featured = false }: CardProps) {
       <motion.div
         className="relative overflow-hidden h-full cursor-default"
         initial="idle"
-        animate="idle"
+        animate={isTouchDevice ? "hover" : "idle"}
         whileHover="hover"
       >
         {/* Photo background with zoom-on-hover */}
