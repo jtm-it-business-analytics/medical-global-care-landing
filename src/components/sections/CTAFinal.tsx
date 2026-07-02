@@ -10,7 +10,7 @@ export function CTAFinal() {
     <section
       className="relative overflow-hidden text-center"
       style={{
-        background: "#F5EFE6",
+        background: "#FFFFFF",
         padding: "clamp(96px,16vh,180px) clamp(20px,5vw,72px)",
       }}
     >
@@ -80,7 +80,7 @@ export function CTAFinal() {
             margin: 0,
             marginBottom: "clamp(22px,4vh,38px)",
             fontSize: ".7rem",
-            color: "#CCA78F",
+            color: "#A07B2A",
           }}
         >
           Tu piel merece lo mejor
@@ -91,7 +91,7 @@ export function CTAFinal() {
           style={{ fontSize: "clamp(2.6rem,7vw,6rem)", marginBottom: "clamp(36px,6vh,56px)" }}
         >
           <span className="block">Cuidamos tu salud,</span>
-          <span className="block italic" style={{ color: "#CCA78F" }}>realzamos tu belleza</span>
+          <span className="block italic text-mgc-pink">realzamos tu belleza</span>
         </h2>
 
         <p
@@ -99,17 +99,17 @@ export function CTAFinal() {
           style={{
             fontSize: "clamp(1.1rem,2.2vw,1.8rem)",
             marginBottom: "clamp(28px,4.5vh,44px)",
-            color: "#CCA78F",
+            color: "#0D0D0D",
           }}
         >
-          Atención con previa cita
+          Atención previa cita
         </p>
 
         <a
           href="https://wa.me/51995571195?text=Hola%2C%20quisiera%20reservar%20una%20cita%20en%20Medical%20Global%20Care"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-[14px] bg-[#CCA78F] text-[#F5EFE6] font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#B8937B] hover:-translate-y-[2px]"
+          className="inline-flex items-center gap-[14px] bg-[#C9A961] text-[#0D0D0D] font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#B8943E] hover:-translate-y-[2px]"
           style={{ fontSize: ".74rem", letterSpacing: ".22em", padding: "20px 40px" }}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">

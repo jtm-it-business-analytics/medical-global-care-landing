@@ -2,14 +2,13 @@
 
 @theme {
   /* Brand colors */
-  --color-mgc-black:      #000000;
-  --color-mgc-gold:       #D4AF6A;
+  --color-mgc-black:      #0D0D0D;
+  --color-mgc-gold:       #C9A961;
   --color-mgc-gold-deep:  #9C7A3D;
   --color-mgc-cream:      #F5EFE6;
-  --color-mgc-hero:       #CCA78F;
-  --color-mgc-teal:       #2E8B7A;
-  --color-mgc-pink:       #E3D7CF;
-  --color-mgc-sage:       #E3D7CF;
+  --color-mgc-teal:       #C9A961;
+  --color-mgc-pink:       #C9A961;
+  --color-mgc-sage:       #C9A961;
 
   /* Font families — referencing Next.js font CSS variables (--nf-*) */
   --font-playfair:   var(--nf-playfair), serif;
@@ -19,10 +18,11 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    font-size: 107%;
   }
 
   ::selection {
-    background-color: #2E8B7A33;
+    background-color: #C9A96133;
     color: #0D0D0D;
   }
 
@@ -31,35 +31,35 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #F5EFE6;
+    background: #FAFAF8;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #2E8B7A44;
+    background: #C9A96144;
     border-radius: 3px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #2E8B7A88;
+    background: #C9A96188;
   }
 }
 
 @utility gold-glow {
-  box-shadow: 0 0 30px rgba(212, 175, 106, 0.15), 0 0 60px rgba(212, 175, 106, 0.05);
+  box-shadow: 0 0 30px rgba(201, 169, 97, 0.18), 0 0 60px rgba(201, 169, 97, 0.07);
 }
 
 @utility gold-text-glow {
-  text-shadow: 0 0 40px rgba(212, 175, 106, 0.3);
+  text-shadow: 0 0 40px rgba(201, 169, 97, 0.35);
 }
 
 @utility teal-text-glow {
-  text-shadow: 0 0 40px rgba(46, 139, 122, 0.35), 0 0 80px rgba(46, 139, 122, 0.15);
+  text-shadow: 0 0 40px rgba(201, 169, 97, 0.3), 0 0 80px rgba(201, 169, 97, 0.12);
 }
 
 @utility pink-text-glow {
-  text-shadow: 0 0 40px rgba(227, 215, 207, 0.6), 0 0 80px rgba(227, 215, 207, 0.25);
+  text-shadow: 0 0 40px rgba(201, 169, 97, 0.4), 0 0 80px rgba(201, 169, 97, 0.18);
 }
 
 @utility border-gold-subtle {
-  border-color: rgba(212, 175, 106, 0.15);
+  border-color: rgba(201, 169, 97, 0.18);
 }

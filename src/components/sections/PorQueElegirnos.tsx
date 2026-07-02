@@ -10,30 +10,33 @@ const pilares = [
     titulo: "Profesional",
     desc: "Lenguaje preciso, respaldado por criterio médico. Sin promesas exageradas, priorizamos resultados verificables y naturales. Cada tratamiento parte de un diagnóstico riguroso.",
     delay: 0.04,
-    bg: "#F5EFE6",
-    textColor: "#CCA78F",
-    descColor: "rgba(0,0,0,.60)",
-    accentLine: "rgba(204,167,143,.45)",
+    bg: "#0D0D0D",
+    textColor: "#C9A961",
+    descColor: "rgba(245,239,230,.72)",
+    accentLine: "rgba(201,169,97,.4)",
+    border: undefined,
     extraPadding: false,
   },
   {
     titulo: "Cercana",
     desc: "Trato cálido y empático, sin perder formalidad. Nos dirigimos a las personas, no solo a los procedimientos. Cada paciente merece sentirse escuchado.",
     delay: 0.12,
-    bg: "#F5EFE6",
-    textColor: "#CCA78F",
-    descColor: "rgba(0,0,0,.60)",
-    accentLine: "rgba(204,167,143,.45)",
+    bg: "#C9A961",
+    textColor: "#0D0D0D",
+    descColor: "rgba(13,13,13,.75)",
+    accentLine: "rgba(13,13,13,.25)",
+    border: undefined,
     extraPadding: true,
   },
   {
     titulo: "Exclusiva",
     desc: "Posicionamiento premium: atención personalizada, resultados de excelencia, experiencia diferenciada. Porque tu piel merece lo mejor.",
     delay: 0.20,
-    bg: "#F5EFE6",
-    textColor: "#CCA78F",
-    descColor: "rgba(0,0,0,.60)",
-    accentLine: "rgba(204,167,143,.45)",
+    bg: "#FFFFFF",
+    textColor: "#0D0D0D",
+    descColor: "rgba(13,13,13,.65)",
+    accentLine: "rgba(201,169,97,.4)",
+    border: "1px solid #0D0D0D",
     extraPadding: false,
   },
 ];
@@ -43,8 +46,8 @@ export function PorQueElegirnos() {
     <section
       style={{
         position: "relative",
-        background: "#F5EFE6",
-        color: "#000000",
+        background: "#FFFFFF",
+        color: "#0D0D0D",
         padding: "clamp(80px,13vh,150px) clamp(20px,5vw,72px)",
         overflow: "hidden",
       }}
@@ -102,17 +105,17 @@ export function PorQueElegirnos() {
           >
             <span
               className="font-montserrat uppercase tracking-[.4em]"
-              style={{ fontSize: ".7rem", color: "#CCA78F" }}
+              style={{ fontSize: ".7rem", color: "#A07B2A" }}
             >
               Por qué elegirnos
             </span>
           </div>
           <h2
             className="font-playfair font-medium m-0 leading-[1.05] tracking-[-0.01em]"
-            style={{ fontSize: "clamp(2rem,4.8vw,3.9rem)", color: "#000000" }}
+            style={{ fontSize: "clamp(2rem,4.8vw,3.9rem)", color: "#0D0D0D" }}
           >
             Tres principios detrás de{" "}
-            <span className="italic" style={{ color: "#CCA78F" }}>cada decisión</span>
+            <span className="italic text-mgc-pink">cada decisión</span>
           </h2>
         </motion.div>
 
@@ -127,9 +130,8 @@ export function PorQueElegirnos() {
               className="flex flex-col"
               style={{
                 background: pilar.bg,
-                border: "1px solid rgba(204, 167, 143, 0.35)",
+                border: pilar.border,
                 borderRadius: "2px",
-                boxShadow: "0 2px 8px rgba(0,0,0,0.05)",
                 padding: pilar.extraPadding
                   ? "clamp(40px,5.5vw,60px) clamp(24px,3vw,40px)"
                   : "clamp(32px,4.5vw,48px) clamp(24px,3vw,40px)",

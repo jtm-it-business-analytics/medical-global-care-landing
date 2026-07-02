@@ -10,7 +10,7 @@ export function SobraDraNieto() {
     <section
       className="relative overflow-hidden"
       style={{
-        background: "#F5EFE6",
+        background: "#FFFFFF",
         padding: "clamp(80px,13vh,150px) 0",
       }}
     >
@@ -78,7 +78,7 @@ export function SobraDraNieto() {
               className="relative w-full overflow-hidden"
               style={{
                 aspectRatio: "1 / 1",
-                border: "1px solid rgba(46,139,122,.25)",
+                border: "1px solid rgba(201,169,97,.35)",
               }}
             >
               <Image
@@ -115,12 +115,12 @@ export function SobraDraNieto() {
             <div className="flex flex-col" style={{ gap: "10px" }}>
               <p
                 className="font-montserrat m-0 tracking-[.04em]"
-                style={{ fontSize: ".75rem", color: "#CCA78F" }}
+                style={{ fontSize: ".75rem", color: "#A07B2A" }}
               >
                 CMP 39306 · RNE 27948
               </p>
               <div
-                style={{ height: "1px", background: "rgba(46,139,122,.2)" }}
+                style={{ height: "1px", background: "rgba(201,169,97,.25)" }}
               />
               <p
                 className="font-montserrat text-mgc-black/65 leading-[1.65] m-0"
@@ -159,13 +159,13 @@ export function SobraDraNieto() {
               >
                 <span
                   className="font-montserrat uppercase tracking-[.4em]"
-                  style={{ fontSize: ".7rem", color: "#CCA78F" }}
+                  style={{ fontSize: ".7rem", color: "#A07B2A" }}
                 >
                   Fundadora
                 </span>
                 <span
                   className="flex-1"
-                  style={{ height: "1px", background: "rgba(227,215,207,.55)" }}
+                  style={{ height: "1px", background: "rgba(201,169,97,.35)" }}
                 />
               </div>
               <h2
@@ -176,7 +176,7 @@ export function SobraDraNieto() {
                 }}
               >
                 Una visión clara detrás de{" "}
-                <span className="italic" style={{ color: "#CCA78F" }}>cada tratamiento</span>
+                <span className="italic text-mgc-pink">cada tratamiento</span>
               </h2>
             </motion.div>
 

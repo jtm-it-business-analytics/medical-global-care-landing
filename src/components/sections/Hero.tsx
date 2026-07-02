@@ -21,7 +21,12 @@ export function Hero() {
         minHeight: "100svh",
         display: "flex",
         flexDirection: "column",
-        background: "#CCA78F",
+        background: "#0D0D0D",
+        backgroundImage: [
+          "radial-gradient(circle at 88% 20%, rgba(201,169,97,0.28), transparent 42%)",
+          "radial-gradient(circle at 95% 90%, rgba(201,169,97,0.16), transparent 50%)",
+          "linear-gradient(135deg, rgba(201,169,97,0.06), transparent 60%)",
+        ].join(", "),
         overflow: "hidden",
       }}
     >
@@ -35,7 +40,7 @@ export function Hero() {
           right: "-7%",
           width: "min(72vh,700px)",
           height: "auto",
-          opacity: 0.08,
+          opacity: 0.06,
           zIndex: 1,
         }}
       >
@@ -80,7 +85,7 @@ export function Hero() {
         {/* Text zone — left on desktop, bottom on mobile */}
         <div className="flex flex-col" style={{ flex: "1 1 420px" }}>
           <motion.p
-            className="font-montserrat font-bold uppercase text-white/80 tracking-[.42em]"
+            className="font-montserrat font-bold uppercase text-mgc-cream/80 tracking-[.42em]"
             style={{
               fontSize: ".72rem",
               margin: 0,
@@ -94,7 +99,7 @@ export function Hero() {
           </motion.p>
 
           <h1
-            className="font-playfair font-medium text-white m-0 leading-[.98] tracking-[-0.01em]"
+            className="font-playfair font-medium text-mgc-cream m-0 leading-[.98] tracking-[-0.01em]"
             style={{ fontSize: "clamp(2.7rem,7vw,7rem)" }}
           >
             <motion.span
@@ -116,7 +121,7 @@ export function Hero() {
           </h1>
 
           <motion.p
-            className="font-montserrat font-bold uppercase text-white/80 tracking-[.3em] m-0"
+            className="font-montserrat font-bold uppercase text-mgc-cream/80 tracking-[.3em] m-0"
             style={{
               fontSize: ".62rem",
               marginTop: "clamp(24px,4.5vh,48px)",
@@ -146,26 +151,27 @@ export function Hero() {
               width: "clamp(220px,36vw,500px)",
               height: "auto",
               objectFit: "contain",
-              filter: "brightness(0) invert(1)",
             }}
             priority
           />
-          <p
-            className="font-montserrat font-bold uppercase text-white tracking-[.28em] m-0 text-center md:text-right"
-            style={{ fontSize: "clamp(1rem,1.6vw,1.4rem)" }}
-          >
-            Atención con previa cita
-          </p>
-          <a
-            href="https://wa.me/51995571195?text=Hola%2C%20quisiera%20reservar%20una%20cita%20en%20Medical%20Global%20Care"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-[14px] bg-[#F5EFE6] text-[#CCA78F] font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#EDE4D6] hover:-translate-y-[2px]"
-            style={{ fontSize: ".72rem", letterSpacing: ".22em", padding: "18px 32px" }}
-          >
-            <WaSvg />
-            Reservar por WhatsApp
-          </a>
+          <div className="flex flex-col" style={{ width: "max-content", gap: "clamp(16px,2.5vh,24px)" }}>
+            <p
+              className="font-montserrat font-bold uppercase text-mgc-cream tracking-[.28em] m-0 text-center md:text-right"
+              style={{ fontSize: "clamp(1rem,1.6vw,1.4rem)" }}
+            >
+              Atención previa cita
+            </p>
+            <a
+              href="https://wa.me/51995571195?text=Hola%2C%20quisiera%20reservar%20una%20cita%20en%20Medical%20Global%20Care"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-[14px] bg-[#C9A961] text-[#0D0D0D] font-montserrat font-semibold uppercase no-underline transition-[background,transform] duration-300 hover:bg-[#B8943E] hover:-translate-y-[2px]"
+              style={{ fontSize: ".72rem", letterSpacing: ".22em", padding: "18px 32px" }}
+            >
+              <WaSvg />
+              Reservar por WhatsApp
+            </a>
+          </div>
         </motion.div>
       </div>
     </section>

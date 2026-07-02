@@ -28,7 +28,7 @@ export function SobreLaMarca() {
     <section
       style={{
         position: "relative",
-        background: "#F5EFE6",
+        background: "#FFFFFF",
         padding: "clamp(80px,13vh,150px) clamp(20px,5vw,72px)",
         overflow: "hidden",
       }}
@@ -86,13 +86,13 @@ export function SobreLaMarca() {
         >
           <span
             className="font-montserrat uppercase tracking-[.4em]"
-            style={{ fontSize: ".7rem", color: "#CCA78F" }}
+            style={{ fontSize: ".7rem", color: "#A07B2A" }}
           >
             Sobre la marca
           </span>
           <span
             className="flex-1"
-            style={{ height: "1px", background: "rgba(204, 167, 143, .55)" }}
+            style={{ height: "1px", background: "rgba(201,169,97,.35)" }}
           />
         </motion.div>
 
@@ -118,7 +118,7 @@ export function SobreLaMarca() {
               transition={{ duration: 1.1, ease, delay: 0.08 }}
             >
               Un centro creado para{" "}
-              <span className="italic" style={{ color: "#CCA78F" }}>quienes exigen</span> lo
+              <span className="italic text-mgc-pink">quienes exigen</span>{"  "}lo
               mejor para su piel
             </motion.h2>
 
@@ -130,7 +130,7 @@ export function SobreLaMarca() {
             >
               <p
                 className="font-montserrat text-mgc-black/70 leading-[1.75] m-0"
-                style={{ fontSize: "clamp(1rem,1.2vw,1.18rem)", maxWidth: "52ch" }}
+                style={{ fontSize: "clamp(1.06rem,1.3vw,1.24rem)", textAlign: "justify" }}
               >
                 Somos un centro de especialidades médicas y estética creado para
                 ofrecer una atención eficiente, segura y personalizada. Orientado

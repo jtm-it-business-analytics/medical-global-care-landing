@@ -54,7 +54,7 @@ const bgVariants = {
 
 const overlayVariants = {
   idle: { opacity: 1 },
-  hover: { opacity: 0.55, transition: { duration: 0.4 } },
+  hover: { opacity: 1 },
 };
 
 const descVariants = {
@@ -145,7 +145,7 @@ export function Especialidades() {
     <section
       className="relative overflow-hidden"
       style={{
-        background: "#F5EFE6",
+        background: "#FFFFFF",
         padding: "clamp(80px,13vh,150px) clamp(20px,5vw,72px)",
       }}
     >
@@ -202,13 +202,13 @@ export function Especialidades() {
           >
             <span
               className="font-montserrat uppercase tracking-[.4em]"
-              style={{ fontSize: ".7rem", color: "#CCA78F" }}
+              style={{ fontSize: ".7rem", color: "#A07B2A" }}
             >
               Cinco especialidades
             </span>
             <span
               className="flex-1"
-              style={{ height: "1px", background: "rgba(227,215,207,.55)" }}
+              style={{ height: "1px", background: "rgba(201,169,97,.35)" }}
             />
           </div>
           <h2
@@ -216,7 +216,7 @@ export function Especialidades() {
             style={{ maxWidth: "fit-content", fontSize: "clamp(2rem,4.6vw,3.8rem)" }}
           >
             Cuidado dermatológico en{" "}
-            <span className="italic" style={{ color: "#CCA78F" }}>todas sus dimensiones</span>
+            <span className="italic text-mgc-pink">todas sus dimensiones</span>
           </h2>
         </motion.div>
 
